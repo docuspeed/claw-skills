@@ -55,4 +55,4 @@ cp -r interdisciplinary-research /path/to/your/workspace/
 
 ## License
 
-[MIT](./LICENSE) © Qizhuan
+[MITNC-1.0](./LICENSE) © Qizhuan
